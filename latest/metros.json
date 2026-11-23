@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-16T15:00:10.833Z",
+  "generated_at": "2026-11-23T15:00:05.192Z",
   "source": "https://pressgeo.com/research",
   "license": "CC-BY-4.0",
   "metros": [
@@ -8,10 +8,10 @@
       "city": "Phoenix",
       "state": "AZ",
       "firmsTracked": 149,
-      "firmsChecked": 137,
-      "firmsCited": 53,
-      "checks": 6181,
-      "citedShare": 0.38686131386861317
+      "firmsChecked": 149,
+      "firmsCited": 57,
+      "checks": 9922,
+      "citedShare": 0.3825503355704698
     },
     {
       "metro": "dallas",
@@ -37,7 +37,7 @@
       "metro": "houston",
       "city": "Houston",
       "state": "TX",
-      "firmsTracked": 171,
+      "firmsTracked": 176,
       "firmsChecked": 93,
       "firmsCited": 14,
       "checks": 93,
@@ -57,7 +57,7 @@
       "metro": "atlanta",
       "city": "Atlanta",
       "state": "GA",
-      "firmsTracked": 156,
+      "firmsTracked": 159,
       "firmsChecked": 10,
       "firmsCited": 1,
       "checks": 10,
@@ -67,7 +67,7 @@
       "metro": "charlotte",
       "city": "Charlotte",
       "state": "NC",
-      "firmsTracked": 157,
+      "firmsTracked": 159,
       "firmsChecked": 9,
       "firmsCited": 6,
       "checks": 9,
@@ -87,7 +87,7 @@
       "metro": "las-vegas",
       "city": "Las Vegas",
       "state": "NV",
-      "firmsTracked": 156,
+      "firmsTracked": 161,
       "firmsChecked": 12,
       "firmsCited": 1,
       "checks": 12,
@@ -107,7 +107,7 @@
       "metro": "nashville",
       "city": "Nashville",
       "state": "TN",
-      "firmsTracked": 155,
+      "firmsTracked": 163,
       "firmsChecked": 12,
       "firmsCited": 5,
       "checks": 12,
@@ -178,10 +178,10 @@
       "city": "Miami",
       "state": "FL",
       "firmsTracked": 156,
-      "firmsChecked": 72,
-      "firmsCited": 32,
-      "checks": 1536,
-      "citedShare": 0.4444444444444444
+      "firmsChecked": 156,
+      "firmsCited": 68,
+      "checks": 4680,
+      "citedShare": 0.4358974358974359
     },
     {
       "metro": "salt-lake-city",
@@ -218,10 +218,10 @@
       "city": "Vancouver",
       "state": "BC",
       "firmsTracked": 17,
-      "firmsChecked": 0,
-      "firmsCited": 0,
-      "checks": 0,
-      "citedShare": null
+      "firmsChecked": 17,
+      "firmsCited": 5,
+      "checks": 480,
+      "citedShare": 0.29411764705882354
     },
     {
       "metro": "calgary",
@@ -235,11 +235,11 @@
     }
   ],
   "totals": {
-    "firmsTracked": 3160,
-    "firmsChecked": 1387,
-    "firmsCited": 459,
-    "checks": 23525,
-    "citedShare": 0.330930064888248,
+    "firmsTracked": 3183,
+    "firmsChecked": 1500,
+    "firmsCited": 504,
+    "checks": 30890,
+    "citedShare": 0.336,
     "markets": 23,
     "services": 14
   }
