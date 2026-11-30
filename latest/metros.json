@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23T15:00:05.192Z",
+  "generated_at": "2026-11-30T15:00:03.588Z",
   "source": "https://pressgeo.com/research",
   "license": "CC-BY-4.0",
   "metros": [
@@ -9,9 +9,9 @@
       "state": "AZ",
       "firmsTracked": 149,
       "firmsChecked": 149,
-      "firmsCited": 57,
-      "checks": 9922,
-      "citedShare": 0.3825503355704698
+      "firmsCited": 59,
+      "checks": 11851,
+      "citedShare": 0.3959731543624161
     },
     {
       "metro": "dallas",
@@ -37,7 +37,7 @@
       "metro": "houston",
       "city": "Houston",
       "state": "TX",
-      "firmsTracked": 176,
+      "firmsTracked": 177,
       "firmsChecked": 93,
       "firmsCited": 14,
       "checks": 93,
@@ -119,9 +119,9 @@
       "state": "WA",
       "firmsTracked": 157,
       "firmsChecked": 157,
-      "firmsCited": 78,
-      "checks": 5007,
-      "citedShare": 0.4968152866242038
+      "firmsCited": 80,
+      "checks": 6579,
+      "citedShare": 0.5095541401273885
     },
     {
       "metro": "san-francisco",
@@ -137,11 +137,11 @@
       "metro": "new-york-city",
       "city": "New York City",
       "state": "NY / NJ",
-      "firmsTracked": 156,
-      "firmsChecked": 156,
+      "firmsTracked": 157,
+      "firmsChecked": 157,
       "firmsCited": 57,
-      "checks": 3720,
-      "citedShare": 0.36538461538461536
+      "checks": 3980,
+      "citedShare": 0.3630573248407643
     },
     {
       "metro": "boston",
@@ -157,11 +157,11 @@
       "metro": "los-angeles",
       "city": "Los Angeles",
       "state": "CA",
-      "firmsTracked": 156,
-      "firmsChecked": 144,
-      "firmsCited": 46,
-      "checks": 1488,
-      "citedShare": 0.3194444444444444
+      "firmsTracked": 159,
+      "firmsChecked": 159,
+      "firmsCited": 49,
+      "checks": 2228,
+      "citedShare": 0.3081761006289308
     },
     {
       "metro": "chicago",
@@ -235,11 +235,11 @@
     }
   ],
   "totals": {
-    "firmsTracked": 3183,
-    "firmsChecked": 1500,
-    "firmsCited": 504,
-    "checks": 30890,
-    "citedShare": 0.336,
+    "firmsTracked": 3188,
+    "firmsChecked": 1516,
+    "firmsCited": 511,
+    "checks": 35391,
+    "citedShare": 0.3370712401055409,
     "markets": 23,
     "services": 14
   }
