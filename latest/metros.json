@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T15:00:09.546Z",
+  "generated_at": "2026-12-14T15:00:09.846Z",
   "source": "https://pressgeo.com/research",
   "license": "CC-BY-4.0",
   "metros": [
@@ -10,14 +10,14 @@
       "firmsTracked": 149,
       "firmsChecked": 149,
       "firmsCited": 59,
-      "checks": 12763,
+      "checks": 13531,
       "citedShare": 0.3959731543624161
     },
     {
       "metro": "dallas",
       "city": "Dallas",
       "state": "TX",
-      "firmsTracked": 165,
+      "firmsTracked": 171,
       "firmsChecked": 104,
       "firmsCited": 13,
       "checks": 104,
@@ -37,7 +37,7 @@
       "metro": "houston",
       "city": "Houston",
       "state": "TX",
-      "firmsTracked": 177,
+      "firmsTracked": 178,
       "firmsChecked": 93,
       "firmsCited": 14,
       "checks": 93,
@@ -47,7 +47,7 @@
       "metro": "austin",
       "city": "Austin",
       "state": "TX",
-      "firmsTracked": 156,
+      "firmsTracked": 159,
       "firmsChecked": 26,
       "firmsCited": 5,
       "checks": 26,
@@ -87,7 +87,7 @@
       "metro": "las-vegas",
       "city": "Las Vegas",
       "state": "NV",
-      "firmsTracked": 162,
+      "firmsTracked": 171,
       "firmsChecked": 12,
       "firmsCited": 1,
       "checks": 12,
@@ -97,7 +97,7 @@
       "metro": "orlando",
       "city": "Orlando",
       "state": "FL",
-      "firmsTracked": 156,
+      "firmsTracked": 157,
       "firmsChecked": 12,
       "firmsCited": 1,
       "checks": 12,
@@ -107,7 +107,7 @@
       "metro": "nashville",
       "city": "Nashville",
       "state": "TN",
-      "firmsTracked": 163,
+      "firmsTracked": 168,
       "firmsChecked": 12,
       "firmsCited": 5,
       "checks": 12,
@@ -119,9 +119,9 @@
       "state": "WA",
       "firmsTracked": 157,
       "firmsChecked": 157,
-      "firmsCited": 82,
-      "checks": 7801,
-      "citedShare": 0.5222929936305732
+      "firmsCited": 85,
+      "checks": 8888,
+      "citedShare": 0.5414012738853503
     },
     {
       "metro": "san-francisco",
@@ -130,7 +130,7 @@
       "firmsTracked": 156,
       "firmsChecked": 96,
       "firmsCited": 39,
-      "checks": 1680,
+      "checks": 1872,
       "citedShare": 0.40625
     },
     {
@@ -197,7 +197,7 @@
       "metro": "boise",
       "city": "Boise",
       "state": "ID",
-      "firmsTracked": 157,
+      "firmsTracked": 159,
       "firmsChecked": 12,
       "firmsCited": 3,
       "checks": 12,
@@ -220,7 +220,7 @@
       "firmsTracked": 19,
       "firmsChecked": 19,
       "firmsCited": 7,
-      "checks": 504,
+      "checks": 538,
       "citedShare": 0.3684210526315789
     },
     {
@@ -235,12 +235,12 @@
     }
   ],
   "totals": {
-    "firmsTracked": 3205,
+    "firmsTracked": 3232,
     "firmsChecked": 1538,
-    "firmsCited": 517,
-    "checks": 37979,
-    "citedShare": 0.3361508452535761,
+    "firmsCited": 520,
+    "checks": 40060,
+    "citedShare": 0.3381014304291287,
     "markets": 23,
-    "services": 14
+    "services": 16
   }
 }
