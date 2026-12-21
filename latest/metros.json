@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:00:09.846Z",
+  "generated_at": "2026-12-21T15:00:03.431Z",
   "source": "https://pressgeo.com/research",
   "license": "CC-BY-4.0",
   "metros": [
@@ -10,7 +10,7 @@
       "firmsTracked": 149,
       "firmsChecked": 149,
       "firmsCited": 59,
-      "checks": 13531,
+      "checks": 14539,
       "citedShare": 0.3959731543624161
     },
     {
@@ -87,7 +87,7 @@
       "metro": "las-vegas",
       "city": "Las Vegas",
       "state": "NV",
-      "firmsTracked": 171,
+      "firmsTracked": 174,
       "firmsChecked": 12,
       "firmsCited": 1,
       "checks": 12,
@@ -97,7 +97,7 @@
       "metro": "orlando",
       "city": "Orlando",
       "state": "FL",
-      "firmsTracked": 157,
+      "firmsTracked": 160,
       "firmsChecked": 12,
       "firmsCited": 1,
       "checks": 12,
@@ -107,7 +107,7 @@
       "metro": "nashville",
       "city": "Nashville",
       "state": "TN",
-      "firmsTracked": 168,
+      "firmsTracked": 171,
       "firmsChecked": 12,
       "firmsCited": 5,
       "checks": 12,
@@ -119,29 +119,29 @@
       "state": "WA",
       "firmsTracked": 157,
       "firmsChecked": 157,
-      "firmsCited": 85,
-      "checks": 8888,
-      "citedShare": 0.5414012738853503
+      "firmsCited": 86,
+      "checks": 9260,
+      "citedShare": 0.5477707006369427
     },
     {
       "metro": "san-francisco",
       "city": "San Francisco",
       "state": "CA",
-      "firmsTracked": 156,
-      "firmsChecked": 96,
-      "firmsCited": 39,
-      "checks": 1872,
-      "citedShare": 0.40625
+      "firmsTracked": 159,
+      "firmsChecked": 145,
+      "firmsCited": 59,
+      "checks": 2970,
+      "citedShare": 0.4068965517241379
     },
     {
       "metro": "new-york-city",
       "city": "New York City",
       "state": "NY / NJ",
-      "firmsTracked": 157,
-      "firmsChecked": 157,
-      "firmsCited": 57,
-      "checks": 3980,
-      "citedShare": 0.3630573248407643
+      "firmsTracked": 167,
+      "firmsChecked": 166,
+      "firmsCited": 59,
+      "checks": 4529,
+      "citedShare": 0.35542168674698793
     },
     {
       "metro": "boston",
@@ -157,11 +157,11 @@
       "metro": "los-angeles",
       "city": "Los Angeles",
       "state": "CA",
-      "firmsTracked": 159,
-      "firmsChecked": 159,
+      "firmsTracked": 160,
+      "firmsChecked": 160,
       "firmsCited": 49,
-      "checks": 2228,
-      "citedShare": 0.3081761006289308
+      "checks": 2384,
+      "citedShare": 0.30625
     },
     {
       "metro": "chicago",
@@ -235,11 +235,11 @@
     }
   ],
   "totals": {
-    "firmsTracked": 3232,
-    "firmsChecked": 1538,
-    "firmsCited": 520,
-    "checks": 40060,
-    "citedShare": 0.3381014304291287,
+    "firmsTracked": 3255,
+    "firmsChecked": 1597,
+    "firmsCited": 543,
+    "checks": 43243,
+    "citedShare": 0.3400125234815279,
     "markets": 23,
     "services": 16
   }
