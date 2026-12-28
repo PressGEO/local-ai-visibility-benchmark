@@ -1,24 +1,24 @@
 metro,city,state,firms_tracked,firms_checked,firms_cited,checks_90d,cited_share
-phoenix,Phoenix,AZ,149,149,59,14539,0.3960
-dallas,Dallas,TX,171,104,13,104,0.1250
-tampa,Tampa,FL,165,95,12,95,0.1263
-houston,Houston,TX,178,93,14,93,0.1505
-austin,Austin,TX,159,26,5,26,0.1923
-atlanta,Atlanta,GA,159,10,1,10,0.1000
-charlotte,Charlotte,NC,159,9,6,9,0.6667
-denver,Denver,CO,156,12,2,12,0.1667
-las-vegas,Las Vegas,NV,174,12,1,12,0.0833
-orlando,Orlando,FL,160,12,1,12,0.0833
-nashville,Nashville,TN,171,12,5,12,0.4167
-seattle,Seattle,WA,157,157,86,9260,0.5478
-san-francisco,San Francisco,CA,159,145,59,2970,0.4069
-new-york-city,New York City,NY / NJ,167,166,59,4529,0.3554
-boston,Boston,MA,156,96,38,1236,0.3958
-los-angeles,Los Angeles,CA,160,160,49,2384,0.3063
-chicago,Chicago,IL,162,137,53,2623,0.3869
-miami,Miami,FL,159,159,68,4755,0.4277
-salt-lake-city,Salt Lake City,UT,156,12,2,12,0.1667
-boise,Boise,ID,159,12,3,12,0.2500
-toronto,Toronto,ON,0,0,0,0,
-vancouver,Vancouver,BC,19,19,7,538,0.3684
-calgary,Calgary,AB,0,0,0,0,
+phoenix,Phoenix,AZ,469,157,62,15888,0.3949
+dallas,Dallas,TX,470,104,13,104,0.1250
+tampa,Tampa,FL,473,95,12,95,0.1263
+houston,Houston,TX,478,93,14,93,0.1505
+austin,Austin,TX,468,26,5,26,0.1923
+atlanta,Atlanta,GA,467,27,4,153,0.1481
+charlotte,Charlotte,NC,475,25,8,174,0.3200
+denver,Denver,CO,475,80,27,1143,0.3375
+las-vegas,Las Vegas,NV,469,60,16,730,0.2667
+orlando,Orlando,FL,472,72,7,72,0.0972
+nashville,Nashville,TN,475,12,5,12,0.4167
+seattle,Seattle,WA,464,178,96,11013,0.5393
+san-francisco,San Francisco,CA,461,228,88,5542,0.3860
+new-york-city,New York City,NY / NJ,465,173,63,6414,0.3642
+boston,Boston,MA,468,96,38,1236,0.3958
+los-angeles,Los Angeles,CA,467,170,49,2693,0.2882
+chicago,Chicago,IL,472,137,53,2623,0.3869
+miami,Miami,FL,465,159,68,4755,0.4277
+salt-lake-city,Salt Lake City,UT,466,12,2,12,0.1667
+boise,Boise,ID,462,12,3,12,0.2500
+toronto,Toronto,ON,463,0,0,0,
+vancouver,Vancouver,BC,461,19,7,538,0.3684
+calgary,Calgary,AB,460,0,0,0,
